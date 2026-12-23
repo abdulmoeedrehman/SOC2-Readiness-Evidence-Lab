@@ -1,0 +1,6 @@
+vuln_id,severity,detected_at,remediated_at
+V001,critical,2026-11-01T12:00:00Z,2026-11-05T12:00:00Z
+V002,critical,2026-11-01T12:00:00Z,
+V003,high,2026-11-25T12:00:00Z,
+V004,medium,2026-11-01T12:00:00Z,
+V005,low,2026-11-01T12:00:00Z,2026-11-10T12:00:00Z

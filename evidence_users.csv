@@ -1,0 +1,10 @@
+user_id,kind,employment,enabled,mfa,terminated_at,disabled_at,privileged
+U001,human,active,true,true,,,true
+U002,human,active,true,true,,,false
+U003,human,active,true,false,,,false
+U004,human,active,true,true,,,true
+U005,human,active,true,true,,,true
+U006,human,active,true,true,,,false
+U007,human,terminated,true,true,2026-11-20T12:00:00Z,,false
+U008,human,terminated,false,true,2026-11-10T12:00:00Z,2026-11-10T16:00:00Z,false
+S001,service,not_applicable,true,false,,,true

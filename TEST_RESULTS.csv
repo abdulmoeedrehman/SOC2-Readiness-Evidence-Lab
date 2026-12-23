@@ -1,0 +1,23 @@
+control_id,item_id,result,detail,evidence_file,csv_row
+CTL-01,U001,PASS,MFA required for enabled active human accounts,evidence_users.csv,2
+CTL-01,U002,PASS,MFA required for enabled active human accounts,evidence_users.csv,3
+CTL-01,U003,FAIL,MFA required for enabled active human accounts,evidence_users.csv,4
+CTL-01,U004,PASS,MFA required for enabled active human accounts,evidence_users.csv,5
+CTL-01,U005,PASS,MFA required for enabled active human accounts,evidence_users.csv,6
+CTL-01,U006,PASS,MFA required for enabled active human accounts,evidence_users.csv,7
+CTL-02,U007,FAIL,Disable within 24 hours; observed elapsed 252.0h,evidence_users.csv,8
+CTL-02,U008,PASS,Disable within 24 hours; observed elapsed 4.0h,evidence_users.csv,9
+CTL-03,U001,PASS,Independent approval within 90 days; review age 15.5 days,evidence_access_reviews.csv,2
+CTL-03,U004,PASS,Independent approval within 90 days; review age 15.5 days,evidence_access_reviews.csv,3
+CTL-03,U005,FAIL,Independent approval within 90 days; review age 107.5 days,evidence_access_reviews.csv,4
+CTL-04,CH001,PASS,Independent approval before deployment and passing tests required,evidence_changes.csv,2
+CTL-04,CH002,PASS,Independent approval before deployment and passing tests required,evidence_changes.csv,3
+CTL-04,CH003,FAIL,Independent approval before deployment and passing tests required,evidence_changes.csv,4
+CTL-04,CH004,PASS,Independent approval before deployment and passing tests required,evidence_changes.csv,5
+CTL-04,CH005,FAIL,Independent approval before deployment and passing tests required,evidence_changes.csv,6
+CTL-05,V001,PASS,critical remediation deadline 7 days; elapsed 4.0 days,evidence_vulnerabilities.csv,2
+CTL-05,V002,FAIL,critical remediation deadline 7 days; elapsed 29.5 days,evidence_vulnerabilities.csv,3
+CTL-05,V003,PASS,high remediation deadline 14 days; elapsed 5.5 days,evidence_vulnerabilities.csv,4
+CTL-06,IDP,PASS,Logs enabled; retention >=90 days; successful alert test <=30 days old (observed 15.5),evidence_logging.csv,2
+CTL-06,APP,PASS,Logs enabled; retention >=90 days; successful alert test <=30 days old (observed 10.5),evidence_logging.csv,3
+CTL-06,CLOUD,PASS,Logs enabled; retention >=90 days; successful alert test <=30 days old (observed 2.5),evidence_logging.csv,4

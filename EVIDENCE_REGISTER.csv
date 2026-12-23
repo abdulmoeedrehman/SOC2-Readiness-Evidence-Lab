@@ -1,0 +1,7 @@
+evidence_id,file,source_type,fixture_timestamp,owner,records,limitation
+EV-01,evidence_users.csv,Synthetic identity and HR export,2026-11-30T23:59:00Z,IT Operations,9,Invented snapshot; completeness against real HR and applications not verified
+EV-02,evidence_access_reviews.csv,Synthetic review export,2026-11-30T23:59:00Z,IT Operations,3,Reviewer authority and approval authenticity not independently verified
+EV-03,evidence_changes.csv,Synthetic standard deployment export,2026-11-30T23:59:00Z,Engineering,5,No emergency changes or independent CI and repository reconciliation
+EV-04,evidence_vulnerabilities.csv,Synthetic finding export,2026-11-30T23:59:00Z,Security Operations,5,No live scan or complete asset population; selected tests cover critical and high only
+EV-05,evidence_logging.csv,Synthetic configuration and alert export,2026-11-30T23:59:00Z,Security Operations,3,Configuration and delivery assertions are synthetic; historical continuity not established
+EV-06,MANUAL_WORKPAPERS.md,Synthetic policy risk incident and vendor packets,2026-11-30T23:59:00Z,GRC,4,Text fixtures and explicit evidence gaps; no real approvals or assurance report

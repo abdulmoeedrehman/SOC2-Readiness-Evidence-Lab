@@ -1,0 +1,4 @@
+system_id,enabled,retention_days,last_alert_test,alert_received
+IDP,true,180,2026-11-15T12:00:00Z,true
+APP,true,90,2026-11-20T12:00:00Z,true
+CLOUD,true,180,2026-11-28T12:00:00Z,true

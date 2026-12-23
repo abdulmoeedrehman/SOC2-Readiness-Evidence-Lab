@@ -1,0 +1,9 @@
+finding_id,control_id,criterion,classification,affected_items,owner,status,closure_requirement
+F-01,CTL-01,CC6.1,Observed exception,U003,IT Operations,OPEN,Require MFA for every enabled active human account
+F-02,CTL-02,CC6.2,Observed exception,U007,IT Operations,OPEN,Disable access within 24 hours of departure and inspect lifecycle timestamps
+F-03,CTL-03,CC6.3,Observed exception,U005,IT Operations,OPEN,Verify independent retain approval no older than 90 days for every enabled privileged human
+F-04,CTL-04,CC8.1,Observed exception,CH003;CH005,Engineering,OPEN,Verify independent approval before deployment and successful tests
+F-05,CTL-05,CC7.1,Observed exception,V002,Security Operations,OPEN,Resolve critical findings within 7 days and high findings within 14 days
+F-06,CTL-08,CC3.2,Evidence gap,See MANUAL_WORKPAPERS.md,GRC,OPEN,Obtain approved risk assessment with treatment owners and documented acceptance
+F-07,CTL-09,CC7.4,Evidence gap,See MANUAL_WORKPAPERS.md,Security Operations,OPEN,Inspect scenario exercise records attendance decisions follow-up and closure evidence
+F-08,CTL-10,CC9.2,Evidence gap,See MANUAL_WORKPAPERS.md,Vendor Owner,OPEN,Review report scope period opinion exceptions relevant complementary user controls and residual risk

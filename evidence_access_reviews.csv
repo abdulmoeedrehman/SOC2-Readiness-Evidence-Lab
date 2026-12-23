@@ -1,0 +1,4 @@
+user_id,reviewed_at,reviewer,decision
+U001,2026-11-15T12:00:00Z,U004,retain
+U004,2026-11-15T12:00:00Z,U001,retain
+U005,2026-08-15T12:00:00Z,U001,retain

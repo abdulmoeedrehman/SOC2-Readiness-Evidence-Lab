@@ -1,0 +1,11 @@
+control_id,criterion,control,owner,frequency,method,evidence,test_procedure,manual_result
+CTL-01,CC6.1,Human MFA coverage,IT Operations,Continuous,Automated,evidence_users.csv,Require MFA for every enabled active human account,
+CTL-02,CC6.2,Timely termination access removal,IT Operations,Per departure,Automated,evidence_users.csv,Disable access within 24 hours of departure and inspect lifecycle timestamps,
+CTL-03,CC6.3,Privileged human access review,IT Operations,Every 90 days,Automated,evidence_users.csv; evidence_access_reviews.csv,Verify independent retain approval no older than 90 days for every enabled privileged human,
+CTL-04,CC8.1,Controlled standard deployment,Engineering,Per deployment,Automated,evidence_changes.csv,Verify independent approval before deployment and successful tests,
+CTL-05,CC7.1,Priority vulnerability remediation,Security Operations,Weekly,Automated,evidence_vulnerabilities.csv,Resolve critical findings within 7 days and high findings within 14 days,
+CTL-06,CC7.2,Logging and alert delivery,Security Operations,Monthly,Automated,evidence_logging.csv,Verify enabled logging with at least 90 days retention and successful alert test within 30 days,
+CTL-07,CC5.3,Policy ownership and approval,GRC,Annual,Manual,MANUAL_WORKPAPERS.md WP-07,Inspect policy approval and ownership then corroborate implementation,LIMITED_SUPPORT
+CTL-08,CC3.2,Risk assessment approval,GRC,Annual and material changes,Manual,MANUAL_WORKPAPERS.md WP-08,Obtain approved risk assessment with treatment owners and documented acceptance,INSUFFICIENT
+CTL-09,CC7.4,Incident response exercise,Security Operations,Annual,Manual,MANUAL_WORKPAPERS.md WP-09,Inspect scenario exercise records attendance decisions follow-up and closure evidence,INSUFFICIENT
+CTL-10,CC9.2,Critical vendor review,Vendor Owner,Annual and before onboarding,Manual,MANUAL_WORKPAPERS.md WP-10,Review report scope period opinion exceptions relevant complementary user controls and residual risk,INSUFFICIENT

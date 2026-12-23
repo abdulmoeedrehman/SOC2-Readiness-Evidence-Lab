@@ -1,4 +1,4 @@
-# SOC 2 Readiness Exercise — Results
+# SOC 2 Readiness Exercise - Results
 
 **SYNTHETIC CASE STUDY. No client work, audit opinion, certification, or assurance.**
 

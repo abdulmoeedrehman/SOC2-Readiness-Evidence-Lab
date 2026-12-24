@@ -52,7 +52,6 @@ Examples found: MFA disabled for U003; departed user U007 still enabled; stale p
 | [ASSESSMENT_REPORT.md](ASSESSMENT_REPORT.md) | Results and remediation priorities |
 | [TEST_RESULTS.csv](TEST_RESULTS.csv) | Resource-level results with source row references |
 | [FINDINGS.csv](FINDINGS.csv) | Open control exceptions and evidence gaps |
-| [LEARNING_GUIDE.md](LEARNING_GUIDE.md) | Walkthrough, exercises, and accurate interview wording |
 | [SOURCES.md](SOURCES.md) | AICPA and Vanta references and mapping basis |
 
 ## Why these rules?
@@ -65,4 +64,3 @@ The design practices the transparent test-and-evidence pattern described in Vant
 
 Abdul Moeed Rehman — Cyber Risk, GRC & AI Governance portfolio.
 
-To understand and demonstrate the project, begin with LEARNING_GUIDE.md and reproduce the baseline before describing it as hands-on experience.
